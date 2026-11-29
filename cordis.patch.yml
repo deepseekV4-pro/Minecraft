@@ -1,0 +1,10 @@
+- insert:
+    - id: dsh-custom-commands
+      name: '@local/dsh-custom-commands'
+      config:
+        enabled: true
+        # 填你的 MC 服务器 RCON 信息后 /summon 才会真正执行
+        host: ''
+        port: 25575
+        password: ''
+        timeoutMs: 5000

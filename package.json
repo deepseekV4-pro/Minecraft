@@ -1,0 +1,28 @@
+{
+  "name": "@local/dsh-custom-commands",
+  "version": "1.5.0",
+  "type": "module",
+  "description": "DSH 自定义斜杠命令 + MC 天气/时间系统（雨雪晴雷覆盖层、晨昏色调、Host 状态同步）",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/schemastery": "~3.18.4"
+  },
+  "license": "MIT"
+}
